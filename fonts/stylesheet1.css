@@ -1,0 +1,70 @@
+@font-face {
+	font-family: "Optima LT Std";
+	src: url("Optima LT Std Bold.otf");
+	font-weight: 700;
+}
+
+@font-face {
+	font-family: "Optima LT Std";
+	src: url("Optima LT Std Bold Italic.otf");
+	font-weight: 700;
+	font-style: italic;
+}
+
+@font-face {
+	font-family: "Optima LT Std";
+	src: url("Optima LT Std Black.otf");
+	font-weight: 900;
+}
+
+@font-face {
+	font-family: "Optima LT Std";
+	src: url("Optima LT Std Black Italic.otf");
+	font-weight: 900;
+	font-style: italic;
+}
+
+@font-face {
+	font-family: "Optima LT Std";
+	src: url("Optima LT Std Demi.otf");
+	font-weight: 600;
+}
+
+@font-face {
+	font-family: "Optima LT Std";
+	src: url("Optima LT Std Extra Black.otf");
+	font-weight: 950;
+}
+
+@font-face {
+	font-family: "Optima LT Std";
+	src: url("Optima LT Std Extra Black Italic.otf");
+	font-weight: 950;
+	font-style: italic;
+}
+
+@font-face {
+	font-family: "Optima LT Std";
+	src: url("Optima LT Std Italic.otf");
+	font-weight: 400;
+	font-style: italic;
+}
+
+@font-face {
+	font-family: "Optima LT Std";
+	src: url("Optima LT Std Medium.otf");
+	font-weight: 500;
+}
+
+@font-face {
+	font-family: "Optima LT Std";
+	src: url("Optima LT Std Medium Italic.otf");
+	font-weight: 500;
+	font-style: italic;
+}
+
+@font-face {
+	font-family: "Optima LT Std";
+	src: url("Optima LT Std Roman.otf");
+	font-weight: 400;
+}
